@@ -38,7 +38,7 @@ export default function App() {
     <Router>
       <Routes>
         <Route
-          path="/"
+          path="/financial-reports-page"
           element={<FinancialReportsPage user={user} />}
         />
         <Route
@@ -59,7 +59,7 @@ export default function App() {
         />
         {/* Placeholder login page for now */}
         <Route
-          path="/login"
+          path="/"
           element={
             <div style={{ padding: 20 }}>
               <h2>Login</h2>
